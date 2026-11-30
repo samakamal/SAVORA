@@ -1,0 +1,492 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/images/simple-and-clean-restaurant-logo-template-design-in-brown-color-suitable-for-restaurants-cafe-shops-food-stalls-food-menus-etc-free-vector.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAVORA | Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- LOADING ANIMATION -->
+    <div class="loader" id="loader">
+        <span>SAVORA<span class="gold">.</span></span>
+        <div class="loader-line"><i></i></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="nav container">
+
+            <a href="#home" class="logo">SAVORA<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#story">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Find Us</a>
+                <a href="#reservation" class="nav-reserve">
+                    Reserve a Table ↗
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-image"></div>
+        <div class="hero-shade"></div>
+
+        <div class="container hero-content">
+
+            <p class="eyebrow hero-eyebrow">
+                <span></span>
+                A PLACE TO SLOW DOWN & SAVOUR
+            </p>
+
+            <h1 class="hero-title">
+                Good food.<br>
+                <em>Great</em> company.
+            </h1>
+
+            <p class="hero-description">
+                Thoughtfully prepared dishes, beautiful ingredients,
+                and moments worth sharing. Welcome to SAVORA.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-light">
+                    Explore Our Menu ↗
+                </a>
+
+                <a href="#story" class="hero-link">
+                    Discover Our Story ↓
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-bottom container">
+            <span>FRESH INGREDIENTS · SEASONAL MENUS</span>
+            <span>SCROLL TO EXPLORE ↓</span>
+            <span>EST. 2024 · CAIRO</span>
+        </div>
+
+        <div class="hero-stamp">
+            <span>MADE WITH</span>
+            <b>♥</b>
+            <span>AND PASSION</span>
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="story section" id="story">
+
+        <div class="container story-grid">
+
+            <div class="story-photo reveal">
+                <img
+                    src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85"
+                    alt="Elegant restaurant dining">
+            </div>
+
+            <div class="story-copy reveal">
+
+                <p class="eyebrow">MORE THAN JUST A MEAL</p>
+
+                <h2>
+                    Made for the<br>
+                    <em>moments</em> that matter.
+                </h2>
+
+                <p>
+                    At SAVORA, we believe the best memories are made
+                    around the table. Our kitchen brings together
+                    seasonal ingredients, creative ideas, and a
+                    genuine love for good food.
+                </p>
+
+                <p>
+                    From the first welcome to the last bite, every
+                    detail is considered — so you can simply settle
+                    in and enjoy.
+                </p>
+
+                <a href="#experience" class="underlined-link">
+                    Get to know us ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu-section section" id="menu">
+
+        <div class="container">
+
+            <div class="section-top reveal">
+
+                <div>
+                    <p class="eyebrow">A TASTE OF SAVORA</p>
+                    <h2>Made to be <em>savoured.</em></h2>
+                </div>
+
+                <p>
+                    Seasonal favourites, signature plates,
+                    and little surprises from our kitchen.
+                </p>
+
+            </div>
+
+            <!-- MENU FILTERS -->
+            <div class="menu-filters reveal">
+
+                <button class="filter active" data-filter="all">
+                    All Dishes
+                </button>
+
+                <button class="filter" data-filter="starters">
+                    Starters
+                </button>
+
+                <button class="filter" data-filter="mains">
+                    Mains
+                </button>
+
+                <button class="filter" data-filter="desserts">
+                    Desserts
+                </button>
+
+            </div>
+
+            <!-- FOOD CARDS -->
+            <div class="dish-grid">
+
+                <article class="dish-card reveal"
+                    data-category="starters">
+
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85"
+                            alt="Garden Burrata">
+                        <span class="dish-number">01</span>
+                    </div>
+
+                    <div class="dish-info">
+                        <div>
+                            <h3>Garden Burrata</h3>
+                            <p>Tomato, basil oil, toasted sourdough</p>
+                        </div>
+                        <strong>EGP 320</strong>
+                    </div>
+
+                </article>
+
+                <article class="dish-card reveal"
+                    data-category="mains">
+
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85"
+                            alt="Grilled steak">
+                        <span class="dish-number">02</span>
+                    </div>
+
+                    <div class="dish-info">
+                        <div>
+                            <h3>Fire-Kissed Steak</h3>
+                            <p>Grilled tenderloin, herb butter</p>
+                        </div>
+                        <strong>EGP 690</strong>
+                    </div>
+
+                </article>
+
+                <article class="dish-card reveal"
+                    data-category="mains">
+
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=900&q=85"
+                            alt="Truffle pasta">
+                        <span class="dish-number">03</span>
+                    </div>
+
+                    <div class="dish-info">
+                        <div>
+                            <h3>Truffle Tagliatelle</h3>
+                            <p>Handmade pasta, parmesan, truffle</p>
+                        </div>
+                        <strong>EGP 440</strong>
+                    </div>
+
+                </article>
+
+                <article class="dish-card reveal"
+                    data-category="desserts">
+
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85"
+                            alt="Chocolate dessert">
+                        <span class="dish-number">04</span>
+                    </div>
+
+                    <div class="dish-info">
+                        <div>
+                            <h3>Midnight Chocolate</h3>
+                            <p>Dark chocolate, berries, vanilla</p>
+                        </div>
+                        <strong>EGP 250</strong>
+                    </div>
+
+                </article>
+
+                <article class="dish-card reveal"
+                    data-category="starters">
+
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=85"
+                            alt="Fresh salad">
+                        <span class="dish-number">05</span>
+                    </div>
+
+                    <div class="dish-info">
+                        <div>
+                            <h3>Harvest Greens</h3>
+                            <p>Fresh leaves, citrus, walnuts</p>
+                        </div>
+                        <strong>EGP 280</strong>
+                    </div>
+
+                </article>
+
+                <article class="dish-card reveal"
+                    data-category="desserts">
+
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85"
+                            alt="Layered cake">
+                        <span class="dish-number">06</span>
+                    </div>
+
+                    <div class="dish-info">
+                        <div>
+                            <h3>Velvet Slice</h3>
+                            <p>Vanilla cake, seasonal fruit</p>
+                        </div>
+                        <strong>EGP 230</strong>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="menu-note">
+                Sample menu and prices. Replace with the restaurant's
+                actual menu before publishing.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section class="experience section" id="experience">
+
+        <div class="experience-bg"></div>
+
+        <div class="container experience-inner reveal">
+
+            <p class="eyebrow">THE SAVORA EXPERIENCE</p>
+
+            <h2>
+                Come hungry.<br>
+                <em>Leave happy.</em>
+            </h2>
+
+            <p>
+                Intimate dinners, lively gatherings, and everything
+                in between. Your table is waiting.
+            </p>
+
+            <a href="#reservation" class="btn btn-light">
+                Make it a moment ↗
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- RESERVATION SECTION -->
+    <section class="reservation section" id="reservation">
+
+        <div class="container reservation-grid">
+
+            <div class="reservation-copy reveal">
+
+                <p class="eyebrow">YOUR TABLE IS WAITING</p>
+
+                <h2>
+                    Let's make<br>
+                    <em>a night of it.</em>
+                </h2>
+
+                <p>
+                    Planning a dinner, a celebration, or just a lovely
+                    evening out? Send us your details and our team
+                    will get back to you to confirm.
+                </p>
+
+                <div class="reservation-detail">
+                    <span>✳</span>
+                    <div>
+                        <b>Opening Hours</b>
+                        <p>Daily · 12:00 PM – 12:00 AM</p>
+                    </div>
+                </div>
+
+                <div class="reservation-detail">
+                    <span>⌖</span>
+                    <div>
+                        <b>Find Us</b>
+                        <p>New Cairo, Cairo, Egypt</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <form class="booking-form reveal" id="bookingForm">
+
+                <h3>Request a reservation</h3>
+                <p>We'd love to save you a seat.</p>
+
+                <label for="guestName">Your Name</label>
+                <input type="text" id="guestName"
+                    placeholder="Full name" required>
+
+                <div class="form-row">
+
+                    <div>
+                        <label for="guestEmail">Email Address</label>
+                        <input type="email" id="guestEmail"
+                            placeholder="you@example.com" required>
+                    </div>
+
+                    <div>
+                        <label for="guestPhone">Phone Number</label>
+                        <input type="tel" id="guestPhone"
+                            placeholder="+20" required>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div>
+                        <label for="bookingDate">Date</label>
+                        <input type="date" id="bookingDate" required>
+                    </div>
+
+                    <div>
+                        <label for="guestCount">Guests</label>
+                        <select id="guestCount">
+                            <option>1 guest</option>
+                            <option selected>2 guests</option>
+                            <option>3 guests</option>
+                            <option>4 guests</option>
+                            <option>5 guests</option>
+                            <option>6+ guests</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <label for="bookingMessage">
+                    Anything we should know?
+                </label>
+
+                <textarea id="bookingMessage" rows="3"
+                    placeholder="Special occasion, seating preference..."></textarea>
+
+                <button class="btn btn-dark" type="submit">
+                    Send Reservation Request ↗
+                </button>
+
+                <p class="form-feedback" id="formFeedback"
+                    aria-live="polite">
+                    Demo form. Connect a booking service before launch.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="container footer-main">
+
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    SAVORA<span>.</span>
+                </a>
+                <p>
+                    Good food. Great company.<br>
+                    Come as you are, leave with a story.
+                </p>
+            </div>
+
+            <div>
+                <h4>EXPLORE</h4>
+                <a href="#story">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#experience">Experience</a>
+            </div>
+
+            <div>
+                <h4>VISIT US</h4>
+                <p>New Cairo, Cairo, Egypt</p>
+                <p>Daily · 12 PM – 12 AM</p>
+                <a href="mailto:hello@savora.example">
+                    Contact Us
+                </a>
+            </div>
+
+            <div>
+                <h4>FOLLOW ALONG</h4>
+                <a href="#contact">Instagram ↗</a>
+                <a href="#contact">Facebook ↗</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2026 SAVORA. All rights reserved.</span>
+            <a href="#home">BACK TO TOP ↑</a>
+        </div>
+
+    </footer>
+
+</body>
+</html>
